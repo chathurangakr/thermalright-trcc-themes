@@ -22,6 +22,7 @@ Keep the scripts together in one folder: each one loads the shared drawing helpe
 | `makethemes8.ps1` | WizardCastle, CandleHall, ParchmentMap, PotionLab |
 | `makethemes9.ps1` | ArmorCore, ComicPop, WebCity, CosmicGems |
 | `makethemes10.ps1` | GothicNight, SpeedStorm, EmeraldRing, MetroSunrise |
+| `makethemes11.ps1` | WarpDrive, RainyWindow, DesertDunes, CircuitBoard, LanternFestival |
 
 Other tools:
 

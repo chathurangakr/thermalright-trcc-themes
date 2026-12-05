@@ -1,12 +1,12 @@
 <div align="center">
 
-# Thermalright TRCC Themes: 34 Free Animated LCD Themes
+# Thermalright TRCC Themes: 39 Free Animated LCD Themes
 
-**34 free animated themes for 320x240 Thermalright LCD displays.** Custom `.tr` theme files for Thermalright Control Center (TRCC) that show live CPU temperature, GPU temperature, load, RAM and fan speed on your cooler's screen.
+**39 free animated themes for 320x240 Thermalright LCD displays.** Custom `.tr` theme files for Thermalright Control Center (TRCC) that show live CPU temperature, GPU temperature, load, RAM and fan speed on your cooler's screen.
 
 <img src="previews/hero.gif" alt="Animated preview of custom Thermalright TRCC LCD themes showing CPU and GPU temperature" width="480">
 
-![themes](https://img.shields.io/badge/themes-34-ff4fd8?style=for-the-badge)
+![themes](https://img.shields.io/badge/themes-39-ff4fd8?style=for-the-badge)
 ![resolution](https://img.shields.io/badge/display-320x240-3df5e6?style=for-the-badge)
 ![format](https://img.shields.io/badge/format-.tr-ffd23f?style=for-the-badge)
 ![platform](https://img.shields.io/badge/TRCC-Windows-5aa9ff?style=for-the-badge)
@@ -27,7 +27,7 @@
 
 ## What is in here
 
-- **34 themes** as `.tr` files in [`themes/`](themes), each with a 10-second looping animated background and live sensor readings.
+- **39 themes** as `.tr` files in [`themes/`](themes), each with a 10-second looping animated background and live sensor readings.
 - **Screenshots** in [`previews/`](previews) and **animated previews** in [`previews/animated/`](previews/animated). Click any screenshot below to see that theme move.
 - **The generator scripts** in [`tools/`](tools), so you can change colours, layouts or sensors and rebuild.
 - **Notes on the `.tr` file format** in [`docs/FORMAT.md`](docs/FORMAT.md).
@@ -160,6 +160,13 @@ Original artwork: gothic nights, lightning and energy.
 </tr>
 <tr>
 <td align="center" width="33%"><a href="previews/animated/MetroSunrise.gif"><img src="previews/MetroSunrise.png" alt="MetroSunrise theme for Thermalright TRCC 320x240 LCD: Art-deco city at sunrise with rotating sun rays" width="270"></a><br><b>MetroSunrise</b> &middot; <sub>Big text</sub><br><sub>Art-deco city at sunrise with rotating sun rays.</sub><br><a href="themes/MetroSunrise.tr?raw=true">Download</a> &middot; <a href="previews/animated/MetroSunrise.gif">Animation</a></td>
+<td align="center" width="33%"><a href="previews/animated/WarpDrive.gif"><img src="previews/WarpDrive.png" alt="WarpDrive theme for Thermalright TRCC 320x240 LCD: Stars streaking out of a glowing warp core" width="270"></a><br><b>WarpDrive</b> &middot; <sub>Big text</sub><br><sub>Stars streaking out of a glowing warp core.</sub><br><a href="themes/WarpDrive.tr?raw=true">Download</a> &middot; <a href="previews/animated/WarpDrive.gif">Animation</a></td>
+<td align="center" width="33%"><a href="previews/animated/RainyWindow.gif"><img src="previews/RainyWindow.png" alt="RainyWindow theme for Thermalright TRCC 320x240 LCD: City lights blurred behind raindrops running down glass" width="270"></a><br><b>RainyWindow</b> &middot; <sub>Big text</sub><br><sub>City lights blurred behind raindrops running down glass.</sub><br><a href="themes/RainyWindow.tr?raw=true">Download</a> &middot; <a href="previews/animated/RainyWindow.gif">Animation</a></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="previews/animated/DesertDunes.gif"><img src="previews/DesertDunes.png" alt="DesertDunes theme for Thermalright TRCC 320x240 LCD: Sunset over rolling dunes with cacti and drifting sand" width="270"></a><br><b>DesertDunes</b> &middot; <sub>Big text</sub><br><sub>Sunset over rolling dunes with cacti and drifting sand.</sub><br><a href="themes/DesertDunes.tr?raw=true">Download</a> &middot; <a href="previews/animated/DesertDunes.gif">Animation</a></td>
+<td align="center" width="33%"><a href="previews/animated/CircuitBoard.gif"><img src="previews/CircuitBoard.png" alt="CircuitBoard theme for Thermalright TRCC 320x240 LCD: Signals racing along green circuit board traces" width="270"></a><br><b>CircuitBoard</b> &middot; <sub>Big text</sub><br><sub>Signals racing along green circuit board traces.</sub><br><a href="themes/CircuitBoard.tr?raw=true">Download</a> &middot; <a href="previews/animated/CircuitBoard.gif">Animation</a></td>
+<td align="center" width="33%"><a href="previews/animated/LanternFestival.gif"><img src="previews/LanternFestival.png" alt="LanternFestival theme for Thermalright TRCC 320x240 LCD: Glowing paper lanterns rising over a night lake" width="270"></a><br><b>LanternFestival</b> &middot; <sub>Big text</sub><br><sub>Glowing paper lanterns rising over a night lake.</sub><br><a href="themes/LanternFestival.tr?raw=true">Download</a> &middot; <a href="previews/animated/LanternFestival.gif">Animation</a></td>
 </tr>
 </table>
 
@@ -203,6 +210,11 @@ Every theme shows the time, CPU temperature, GPU temperature, CPU load and GPU l
 | [SpeedStorm](themes/SpeedStorm.tr?raw=true) | Big text | &#x2714; | - | - | &#x2714; | - | - | &#x2714; |
 | [EmeraldRing](themes/EmeraldRing.tr?raw=true) | Big text | &#x2714; | - | - | &#x2714; | - | - | &#x2714; |
 | [MetroSunrise](themes/MetroSunrise.tr?raw=true) | Big text | &#x2714; | - | - | &#x2714; | - | - | &#x2714; |
+| [WarpDrive](themes/WarpDrive.tr?raw=true) | Big text | &#x2714; | - | - | &#x2714; | - | - | &#x2714; |
+| [RainyWindow](themes/RainyWindow.tr?raw=true) | Big text | &#x2714; | - | - | &#x2714; | - | - | - |
+| [DesertDunes](themes/DesertDunes.tr?raw=true) | Big text | &#x2714; | - | - | &#x2714; | - | - | &#x2714; |
+| [CircuitBoard](themes/CircuitBoard.tr?raw=true) | Big text | &#x2714; | - | - | &#x2714; | - | - | &#x2714; |
+| [LanternFestival](themes/LanternFestival.tr?raw=true) | Big text | &#x2714; | - | - | &#x2714; | - | - | - |
 
 ## Good to know
 
